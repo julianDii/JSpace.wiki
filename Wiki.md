@@ -6,4 +6,5 @@ import { AceOutputComponent }           from "./ace-output/ace-output.component"
 
 2. empty line after methods
 3. no obvious comments in code
+4. one extra line at the end of the file
 
