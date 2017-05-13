@@ -1,4 +1,4 @@
-Story/Aufbau
+# Story/Aufbau
 
 Wir bewegen uns in einer Galaxy welches aus JavaScript besteht. Die Rakete des Spielers stürzt auf einem unbekannten Planeten ab und wir sind gefordert einzelteile für die Reparatur im laufe des Spiels zu besorgen. Dabei interagieren wir mit unserem treuen Boardcomputer der uns mit Tipps und Tricks zur Seite steht.
 Da wir ohne Sauerstoff nicht herumwandern können, wird dieser Faktor eine bedeutendere Rolle in unserem Spiel spielen.
