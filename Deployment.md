@@ -9,4 +9,4 @@
 Now you should be able to run the server from inside of the Server folder. Just type // node server.js //. In the console should be a message "JSpace server started on port 3000!".
 In the second console install the ace editor via npm // npm i -S ng2-ace-editor // from inside the Jspace folder. Then you can start the development server with the command // ng serve //. There should be some green text in the console.
 
-1. Now open chrome and open http://localhost:4200/.
+1. Now open chrome on http://localhost:4200/.
