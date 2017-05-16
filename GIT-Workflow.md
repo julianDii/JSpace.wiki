@@ -1,14 +1,14 @@
-1. We name our:
+## 1. Naming of our branches
 * feature branches as "feature"
 * bug fix branches as "bugfix" or "fix"
 * other branches "dev" or "chore"
 
-2. How to create new feature or fix branch:
+## 2. How to create a new branch and how to fix one
 * pull the latest master from origin: `git pull origin master`
-* create new branch with correct syntax: git checkout -b feature/yourFeatureName
+* create new branch with correct syntax: `git checkout -b feature/yourFeatureName`
 * happy developing
 
-3. How to push local feature branch to master as new remote branch
+## 3. How to push local feature branch to master as new remote branch
 * git push origin feature/yourFeatureName
 * or when you want to give you local branch a different remote name
 * git push origin feature/(the name of the branch on your local machine) feature/(the name of the branch on the remote server)
