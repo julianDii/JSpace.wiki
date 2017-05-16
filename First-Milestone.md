@@ -6,11 +6,11 @@ Durch Kniffe und Rätsel werden wir dem Spieler die grundlegende Semantik und di
 
 ## Projektziel bis zum 24.05.2017
 - Drei funktionierende Aufgaben mit Storyverknüpfung
-   1. Aufgabe:
+   + Aufgabe 1:
 Teste ob das Eingegebene auch tatsächlich der Konvention aus der JSON-Datei entspricht. Es dürfen nur Strings eingegeben werden, da unser “Boardcomputer” nach einem Namen fragt.
-   2. Aufgabe:
+   + Aufgabe 2:
 In dieser Aufgabe soll einer Variablen, welches “oxygen” heißen muss, ein Wert, welches nicht größer als 100 sein darf, zugewiesen werden. Dazu überprüfen wir wieder anhand einer JSON-Datei ob alle Konventionen wie z.B. das Keyword “var” oder das Semikolon am Ende gesetzt wurden.
-   3. Aufgabe:
+   + Aufgabe 3:
 Wir möchten unser “oxygen”-Wert aus der vorherigen Aufgabe verdoppeln. Dazu prüfen wir wie vorher nach den geforderten Konventionen. Beispiel für ein mögliche Lösung wäre:
 `
 oxygen = oxygen * 2;
