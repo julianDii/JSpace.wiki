@@ -4,7 +4,7 @@ Wir bewegen uns in einer Galaxie eines alternativen Universums dessen Gesetze au
 Da wir ohne Sauerstoff nicht herumwandern können, wird dieser Faktor eine bedeutendere Rolle in unserem Spiel spielen.
 Durch Kniffe und Rätsel werden wir dem Spieler die grundlegende Semantik und die Syntax der Programmiersprache JavaScript näherbringen.
 
-## Projektziel bis zum 24.05.2017
+## Projektziel bis zum 17.05.2017
 - Drei funktionierende Aufgaben mit Storyverknüpfung
    + Aufgabe 1:
 Der User wird aufgefordert seinen Namen einzugeben.
@@ -37,7 +37,17 @@ oder
 - Server-Kommunikations-Probleme
 - Hoher Zeitaufwand für die Sichtung von libraries und tools
 
-## Projektziel bis zum 07.06.2017
+## Projektziel bis zum 30.05.2017
+- Testevalutation (welche Probleme und Fehler treten am meisten auf?)
+- Weitere Recherche über Lösungsansätze von bereits bekannten Tutorialseiten wie Codecademy
+- Weitere Ideen für möglichen Feedback zu falschen Antworten des Users
+- Einigung auf Features
+- Bug-Beseitigung
+- Evtl. UI-Anpassung
+- Unit Tests
+- Session Storage(Name, Spielstand)
+- Weitere Aufgaben
+
 
 ## Deployment
 
