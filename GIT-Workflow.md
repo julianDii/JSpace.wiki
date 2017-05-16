@@ -1,12 +1,12 @@
 # Git Workflow
 
 1. We name our:
-* feature branches as feature/
-* bug fix branches as bugfix/ or fix/
-* other branches dev/ or chore/
+* feature branches as "feature"
+* bug fix branches as "bugfix" or "fix"
+* other branches "dev" or "chore"
 
-1. How to create new feature/ or fix branch:
-* pull the latest master from origin: git pull origin master
+1. How to create new feature or fix branch:
+* pull the latest master from origin: `git pull origin master`
 * create new branch with correct syntax: git checkout -b feature/yourFeatureName
 * happy developing
 
