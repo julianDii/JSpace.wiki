@@ -15,13 +15,13 @@ Wir möchten unser “oxygen”-Wert aus der vorherigen Aufgabe verdoppeln. Dazu
 oxygen = oxygen * 2;
 oder
 oxygen = 2 * oxygen;
-Einbindung von “Ace”
-Mögliche falsche Antworten konzipieren
-Fertiges Konzept
-Festlegung der Zeilgruppe
-Testen der boolean Validierung
-Pseudovalidierung des Codes
-Aufgaben im Output anzeigen
+- Einbindung von “Ace”
+- Mögliche falsche Antworten konzipieren
+- Fertiges Konzept
+- Festlegung der Zeilgruppe
+- Testen der boolean Validierung
+- Pseudovalidierung des Codes
+- Aufgaben im Output anzeigen
 Codes aus Input entnehmen
 Antworten im Output Anzeigen
 Nach Clean Code programmieren
