@@ -5,20 +5,20 @@
 * bug fix branches as "bugfix" or "fix"
 * other branches "dev" or "chore"
 
-1. How to create new feature or fix branch:
+2. How to create new feature or fix branch:
 * pull the latest master from origin: `git pull origin master`
 * create new branch with correct syntax: git checkout -b feature/yourFeatureName
 * happy developing
 
-2. How to push local feature branch to master as new remote branch
+3. How to push local feature branch to master as new remote branch
 * git push origin feature/yourFeatureName
 * or when you want to give you local branch a different remote name
 * git push origin feature/(the name of the branch on your local machine) feature/(the name of the branch on the remote server)
 
-3. How to check out remote branch on local machine
+4. How to check out remote branch on local machine
 * You can check all available remote branches with git branch -r 
 * Then just check out on the remote branch git checkout (name of the remote branch)
 
-4. Pull-Request - You developed a feature or a bug fix and now you are pretty proud and you want to push your work to the master or milestone branch. Cool but maybe your code is not this perfect as you think it is:). So after you pushed your branch to the project as a new branch (2) got to pull requests and click on create new pull request. Now select the branch you want to push into the master or milestone branch and create the new pull request. Rename the pull request like this: [JSpace] (featurexyx makes super stuff) and in the text field below write a short description. Assign the pull request to you at the right side in the menu and set the status of the pull request (wip(you still working on it/(review(you think you are done and someone should review your code). Once your code is reviewed an there are no issues anymore(status should be merge pls) you can squash merge your branch. When you are done delete the branch.
+5. Pull-Request - You developed a feature or a bug fix and now you are pretty proud and you want to push your work to the master or milestone branch. Cool but maybe your code is not this perfect as you think it is:). So after you pushed your branch to the project as a new branch (2) got to pull requests and click on create new pull request. Now select the branch you want to push into the master or milestone branch and create the new pull request. Rename the pull request like this: [JSpace] (featurexyx makes super stuff) and in the text field below write a short description. Assign the pull request to you at the right side in the menu and set the status of the pull request (wip(you still working on it/(review(you think you are done and someone should review your code). Once your code is reviewed an there are no issues anymore(status should be merge pls) you can squash merge your branch. When you are done delete the branch.
 
-5. How to rebase feature branch....coming soon
+6. How to rebase feature branch....coming soon
