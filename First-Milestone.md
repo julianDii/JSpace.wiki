@@ -4,8 +4,8 @@ Wir bewegen uns in einer Galaxy welches aus JavaScript besteht. Die Rakete des S
 Da wir ohne Sauerstoff nicht herumwandern können, wird dieser Faktor eine bedeutendere Rolle in unserem Spiel spielen.
 Durch Kniffe und Rätsel werden wir dem Spieler die grundlegende Semantik und die Syntax der Programmiersprache JavaScript näherbringen.
 
-Projektziel bis zum 24.05.2017
-Drei funktionierende Aufgaben mit Storyverknüpfung
+## Projektziel bis zum 24.05.2017
+- Drei funktionierende Aufgaben mit Storyverknüpfung
 ### 1. Aufgabe:
 Teste ob das Eingegebene auch tatsächlich der Konvention aus der JSON-Datei entspricht. Es dürfen nur Strings eingegeben werden, da unser “Boardcomputer” nach einem Namen fragt.
 ### 2. Aufgabe:
@@ -33,7 +33,7 @@ boolean Validierung teilweise ungenau
 Serverkommunikationsprobleme
 hoher Zeitaufwand für die Sichtung von libraries und tools
 
-Projektziel bis zum 07.06.2017
+## Projektziel bis zum 07.06.2017
 
 
 ##Deployment
