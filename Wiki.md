@@ -1,5 +1,5 @@
 ## Code Style Guide
-+ Whitespace and from tab all to longest
++ Whitespace and from tab all to longest <br>
 `import { Component, ViewChild, OnInit } from '@angular/core';
 import { AceInputComponent }            from "./ace-input/ace-input.component";
 import { AceOutputComponent }           from "./ace-output/ace-output.component";`
