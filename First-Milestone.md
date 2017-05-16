@@ -23,11 +23,11 @@ oder
 - Testen der boolean Validierung
 - Pseudovalidierung des Codes
 - Aufgaben im Output anzeigen
-Codes aus Input entnehmen
-Antworten im Output Anzeigen
-Nach Clean Code programmieren
-Festlegung der Sprache
-Erstellung eines Zeitplans
+- Codes aus Input entnehmen
+- Antworten im Output Anzeigen
+- Nach Clean Code programmieren
+- Festlegung der Sprache
+- Erstellung eines Zeitplans
 	
 ## Probleme
 - boolean Validierung teilweise ungenau
