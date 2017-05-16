@@ -14,7 +14,9 @@ In dieser Aufgabe soll einer Variablen, welches “oxygen” heißen muss, ein W
 Wir möchten unser “oxygen”-Wert aus der vorherigen Aufgabe verdoppeln. Dazu prüfen wir wie vorher nach den geforderten Konventionen. Beispiel für ein mögliche Lösung wäre:
 `
 oxygen = oxygen * 2;
+`
 oder
+`
 oxygen = 2 * oxygen;
 `
 
