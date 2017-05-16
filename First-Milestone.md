@@ -12,9 +12,12 @@ Teste ob das Eingegebene auch tatsächlich der Konvention aus der JSON-Datei ent
 In dieser Aufgabe soll einer Variablen, welches “oxygen” heißen muss, ein Wert, welches nicht größer als 100 sein darf, zugewiesen werden. Dazu überprüfen wir wieder anhand einer JSON-Datei ob alle Konventionen wie z.B. das Keyword “var” oder das Semikolon am Ende gesetzt wurden.
 ### 3. Aufgabe:
 Wir möchten unser “oxygen”-Wert aus der vorherigen Aufgabe verdoppeln. Dazu prüfen wir wie vorher nach den geforderten Konventionen. Beispiel für ein mögliche Lösung wäre:
+`
 oxygen = oxygen * 2;
 oder
 oxygen = 2 * oxygen;
+`
+
 - Einbindung von “Ace”
 - Mögliche falsche Antworten konzipieren
 - Fertiges Konzept
