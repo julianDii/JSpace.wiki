@@ -8,10 +8,10 @@
 * create new branch with correct syntax: `git checkout -b feature/yourFeatureName`
 * happy developing
 
-## 3. How to push local feature branch to master as new remote branch
-* git push origin feature/yourFeatureName
-* or when you want to give you local branch a different remote name
-* git push origin feature/(the name of the branch on your local machine) feature/(the name of the branch on the remote server)
+## 3. Push to local feature branch to master as a new remote branch
+* `git push origin feature/yourFeatureName`
+* or if you want to give you local branch a different remote name
+  * `git push origin feature/(the name of the branch on your local machine) feature/(the name of the branch on the remote server)`
 
 4. How to check out remote branch on local machine
 * You can check all available remote branches with git branch -r 
