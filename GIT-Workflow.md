@@ -19,7 +19,7 @@
 
 ## 5. Pull-Request
 You developed a feature or a bug fix and now you are pretty proud and you want to push your work to the master or milestone branch. Cool, but maybe your code is not this perfect as you think it is :). So after you pushed your branch to the project as a new branch, go to "pull requests" and click on "create new pull request". Now select the branch you want to push into the master or milestone branch and create the new pull request. Rename the pull request like this: [JSpace] (feature XYZ makes super stuff) and write a short description in the text field below. Assign the pull request to you at the right side in the menu and set the status of the pull request to:
-+ "wip" means you"re still working on it
++ "wip" means you're still working on it
 + "review" means you think you are done and someone should review your code
 Once your code is reviewed and there are no issues anymore(it's important that the status is merged at this point), you can squash merge your branch. When you are done delete the branch.
 
