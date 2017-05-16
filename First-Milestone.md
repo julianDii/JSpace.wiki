@@ -32,12 +32,12 @@ Festlegung der Sprache
 Erstellung eines Zeitplans
 	
 ## Probleme
-boolean Validierung teilweise ungenau
-Serverkommunikationsprobleme
-hoher Zeitaufwand für die Sichtung von libraries und tools
+- boolean Validierung teilweise ungenau
+- Serverkommunikationsprobleme
+- hoher Zeitaufwand für die Sichtung von libraries und tools
 
 ## Projektziel bis zum 07.06.2017
 
 
-##Deployment
+## Deployment
 
