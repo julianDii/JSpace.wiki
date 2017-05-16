@@ -1,25 +1,28 @@
 ## Story/Aufbau
 
-Wir bewegen uns in einer Galaxy welches aus JavaScript besteht. Die Rakete des Spielers stürzt auf einem unbekannten Planeten ab und wir sind gefordert einzelteile für die Reparatur im laufe des Spiels zu besorgen. Dabei interagieren wir mit unserem treuen Boardcomputer der uns mit Tipps und Tricks zur Seite steht.
+Wir bewegen uns in einer Galaxie eines alternativen Universums dessen Gesetze auf JavaScript beruhen. Das Raumschiff des Spielers stürzt auf einem unbekannten Planeten ab und wir sind gefordert einzelteile für die Reparatur im laufe des Spiels zu besorgen. Dabei interagieren wir mit unserem treuen Bordcomputer der uns mit Tipps und Tricks zur Seite steht.
 Da wir ohne Sauerstoff nicht herumwandern können, wird dieser Faktor eine bedeutendere Rolle in unserem Spiel spielen.
 Durch Kniffe und Rätsel werden wir dem Spieler die grundlegende Semantik und die Syntax der Programmiersprache JavaScript näherbringen.
 
 ## Projektziel bis zum 24.05.2017
 - Drei funktionierende Aufgaben mit Storyverknüpfung
    + Aufgabe 1:
-Teste ob das Eingegebene auch tatsächlich der Konvention aus der JSON-Datei entspricht. Es dürfen nur Strings eingegeben werden, da unser “Boardcomputer” nach einem Namen fragt.
+Der User wird aufgefordert seinen Namen einzugeben.
+Wir prüfen ob dieser ein, für JS gültiger, Identifier ist.
    + Aufgabe 2:
-In dieser Aufgabe soll einer Variablen, welches “oxygen” heißen muss, ein Wert, welches nicht größer als 100 sein darf, zugewiesen werden. Dazu überprüfen wir wieder anhand einer JSON-Datei ob alle Konventionen wie z.B. das Keyword “var” oder das Semikolon am Ende gesetzt wurden.
+In dieser Aufgabe soll einer Variablen ein Wert zugewiesen werden. Dabei wird von uns geprüft ob die nötigen Bestandteile wie Keywords, Operator, Identifier und Value richtig verwendet wurden.
    + Aufgabe 3:
-Wir möchten unser “oxygen”-Wert aus der vorherigen Aufgabe verdoppeln. Dazu prüfen wir wie vorher nach den geforderten Konventionen. Beispiel für ein mögliche Lösung wäre:
+Mit der Variablen aus der vorigen Aufgabe soll nun eine einfache Berechnung ausgeführt werden. Genauer soll der Wert verdoppelt werden. Die drei akzeptierten Antworten sind:
 `oxygen = oxygen * 2;`
 oder
 `oxygen = 2 * oxygen;`
+oder
+`oxygen *= 2;`
 
 - Einbindung von “Ace”
 - Mögliche falsche Antworten konzipieren
 - Fertiges Konzept
-- Festlegung der Zeilgruppe
+- Festlegung der Zielgruppe
 - Testen der boolean Validierung
 - Pseudovalidierung des Codes
 - Aufgaben im Output anzeigen
@@ -31,8 +34,8 @@ oder
 	
 ## Probleme
 - boolean Validierung teilweise ungenau
-- Serverkommunikationsprobleme
-- hoher Zeitaufwand für die Sichtung von libraries und tools
+- Server-Kommunikations-Probleme
+- Hoher Zeitaufwand für die Sichtung von libraries und tools
 
 ## Projektziel bis zum 07.06.2017
 
