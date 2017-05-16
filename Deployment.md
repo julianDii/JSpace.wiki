@@ -1,9 +1,7 @@
 ## Deployment
 
-1. Cors - Wird benötigt um den FE und den BE Server gleichzeitig über den Browser anzusprechen. Siehe dazu https://de.wikipedia.org/wiki/Cross-Origin_Resource_Sharing. Cors Browser Plug-in für chrome installieren.
-[CORS](https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi)
-
-
+1. Cors - Is necessary to communicate simultaneously with the FE and BE server. For further information, click this [link](https://de.wikipedia.org/wiki/Cross-Origin_Resource_Sharing).
+Next you should install install the [CORS](https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi) browser plug-in for chrome.
 
 2. The FE Development server und BE server must be started separately. Open two consoles one in the folder Server the other in the folder Jspace. 
 In the server folder install esprima and express via npm (`npm install esprima`, `npm install express`).
