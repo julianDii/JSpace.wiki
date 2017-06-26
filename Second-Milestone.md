@@ -8,6 +8,8 @@
 - Karmatest implementieren
 - Einbindung von CircleCI
 - UI-Tests für alle Aufgaben
+- CSS auslagern
+- Responsive
 - Die neuen Aufgaben ins Front-End einpflegen
 - Local-Storage erweitern
 - Verknüpfung der Aufgaben mit der Story
